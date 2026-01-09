@@ -98,17 +98,3 @@ Commit again.
 
 🔥 This is **NOT beginner anymore**.
 
----
-
-## 👉 Next choice (reply with number)
-
-1️⃣ Deploy now (Netlify)  
-2️⃣ Add charts (Recharts)  
-3️⃣ Start **Project 2: Job Application Tracker**  
-4️⃣ Resume + LinkedIn rewrite  
-
-You are doing **excellent progress**. Keep going 💪
-
-
-
-## 📂 Project Structure
